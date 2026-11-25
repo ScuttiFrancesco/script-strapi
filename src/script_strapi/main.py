@@ -57,6 +57,14 @@ def main() -> None:
         print(f"------------PAGINA {pag}------------")
         chiamata_test('gare-appaltos',pag) """
 
+    download_pdf_from_sito_cc('https://www.carabinieri.it/concorsi/area-concorsi/calendario-concorsi/concorso-interno-per-titoli-ed-esami-per-lammissione-al-8-corso-superiore-di-qualificazione-di-255-allievi-marescialli', False)
+
+    """ prove = get_data_strapi(1, 'concorso-provas')
+    for prova in prove:
+        data = {'title': 'Esercitazione Test'}
+        update_data_strapi('concorso-provas', prova['documentId'], data) """
+        
+
     # inserisce su strapi listaLink salvati in locale come html
     """ folder = 'concorsi_listaLink'
     files = [file for file in os.listdir(folder)]

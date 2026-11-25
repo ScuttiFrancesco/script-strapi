@@ -37,7 +37,7 @@ def download_pdf_from_sito_cc(url: str, single_pdf: bool = True) -> bool:
     headers = {
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
         }
-    folder = 'amm_trasp_collaborazione'    
+    folder = 'concorsi/2025/9'    
     os.makedirs(folder, exist_ok=True)
     if not single_pdf:
         try:
@@ -166,6 +166,7 @@ def get_data_strapi(pag: int, endpoint:str) -> list:
     pag = str(pag)
     endpoint = strapi_url + endpoint
     params = {
+                "filters[slug][$contains]": "esercitazione-test",
                 "pagination[page]": pag,
                 "pagination[pageSize]": "500"
             } 
@@ -176,6 +177,15 @@ def get_data_strapi(pag: int, endpoint:str) -> list:
             return response.json()['data']
         except req.RequestException as e:
             print(f"Error rquesting : {e}")
+
+def update_data_strapi(endpoint: str, document_id: str, data: dict) -> None:
+    url = f"{strapi_url}{endpoint}/{document_id}"
+    try:
+        response = req.put(url, json={'data': data}, headers=headers, proxies=proxy,verify=ssl_verify)
+        response.raise_for_status()
+        print(f"{document_id} Updated successfuly")
+    except req.RequestException as e:
+        print(f"Error inserting data: {getattr(e.response, 'text', e)}")
 
 def get_gare_strapi(pag: int) -> list:
     pag = str(pag)
