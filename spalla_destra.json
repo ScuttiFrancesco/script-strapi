@@ -1,0 +1,64 @@
+[
+            {
+                "__component": "widget.lista-laterale", 
+                "tipologia": "links",
+                "titoloLinks": "Approfondimenti",
+                "titoloAllegati": "Documenti",
+                "listaLinks": [
+                    {           
+                        "etichetta": "Edizioni speciali",
+                        "url": null,
+                        "nuovaPagina": false,
+                        "slug": "/media-e-comunicazione/rassegna-dellarma/edizioni-speciali/artemisia-3-0",
+                        "title": null
+                    },
+                    {                   
+                        "etichetta": "Numeri speciali",
+                        "url": null,
+                        "nuovaPagina": false,
+                        "slug": "/media-e-comunicazione/rassegna-dellarma/numeri-speciali",
+                        "title": null
+                    },
+                    {                       
+                        "etichetta": "Ascolta il podcast voci dalla rassegna",
+                        "url": null,
+                        "nuovaPagina": false,
+                        "slug": "/media-e-comunicazione/podcast/voci-dalla-rassegna/voci-dalla-rassegna",
+                        "title": null
+                    },
+                    {                     
+                        "etichetta": "Gioco da tavolo",
+                        "url": null,
+                        "nuovaPagina": false,
+                        "slug": "/in-vostro-aiuto/consigli/codice-rosso-e-bullismo/gioco-da-tavolo",
+                        "title": null
+                    },
+                    {                    
+                        "etichetta": "Informazioni",
+                        "url": null,
+                        "nuovaPagina": false,
+                        "slug": "media-e-comunicazione/rassegna-dellarma/informazioni",
+                        "title": null
+                    }
+                ],
+                "listaAllegati": null
+            },
+            {
+                "__component": "widget.lista-laterale",
+                "id": 79,
+                "tipologia": "allegati",
+                "titoloLinks": "Approfondimenti",
+                "titoloAllegati": "Documenti Correlati",
+                "listaLinks": [],
+                "listaAllegati": [2834]
+            },
+            {
+                "__component": "widget.info",              
+                "testo": "Informazioni",
+                "slug": "media-e-comunicazione/rassegna-dellarma/informazioni"
+            },
+            {
+                "__component": "widget.menu",            
+                "title": "Menu"
+            }
+        ]

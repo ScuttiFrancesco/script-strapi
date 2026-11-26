@@ -21,4 +21,5 @@ strapi_fields = {
     'concorso-novitas':{'titoloNovita': str, 'concorsis': dict, 'testo': str},
     'concorso-pubblico-proclamas':{'titoloProclamo': str, 'concorsis': dict,},
     'concorsis':{'numero': int, 'titolo': str, 'stato': str,'dataInizio': str, 'dataScadenzaDomanda': str, 'ruolo': str, 'mostraBoxPrenotaOnline': bool, 'tipologia': str, 'posti': str, 'sottotitolo': str, 'codiceConcorso': str, 'descrizione': str, 'listaLink': str, 'publicationDate': str},
+    'prove':{'idGraduatoria': int, 'codiceConcorso': str}
 }
